@@ -9,7 +9,6 @@ Le but du projet est de créer une application web permettant aux responsables d
 * Création et modification de projets
 * Gestion de budget
 * Gestion de ressources
-* Gestion de collaborateurs
 * Création et modification d’un diagramme de Gantt directement depuis l’application
 * Page des statistiques sur l’avancé du projet. (Utilisation des ressources, retard sur les tâches, utilisation du budget,...)
 
